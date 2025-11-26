@@ -1,14 +1,36 @@
 .title {
-    color: blue;
+    color: #1a73e8; /* น้ำเงินสวยแบบ Google */
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    text-align: center;
+    font-family: "Segoe UI", Tahoma, sans-serif;
 }
+
 .btn {
-    background-color: #4caf50;
+    background: linear-gradient(135deg, #4caf50, #2e7d32);
     color: white;
-    padding: 15px 32px;
+    padding: 14px 28px;
     text-align: center;
     text-decoration: none;
     display: inline-block;
     font-size: 16px;
-    margin: 4px 2px;
+    margin: 6px 4px;
     cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    transition: 0.25s;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.btn:hover {
+    background: linear-gradient(135deg, #66bb6a, #388e3c);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.20);
+}
+
+.btn:active {
+    transform: translateY(0);
+    box-shadow: 0 3px 6px rgba(0,0,0,0.15);
 }
